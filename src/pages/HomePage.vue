@@ -1,166 +1,242 @@
-<script setup lang="ts"></script>
+<script setup lang="ts">
+import { nusantaraInfo, tribalCultures } from '@/libs/item.constant'
+</script>
 
 <template>
-  <div class="mx-20">
-    <div
-      class="my-10 h-[36vw] bg-cover bg-center relative rounded-4xl bg-[url('/images/nusantara.avif')]"
-    >
-      <div class="absolute inset-0 bg-black/50 rounded-4xl"></div>
-
-      <div
-        class="absolute max-w-[50%] flex flex-col items-start gap-2 bottom-24 left-14 text-white z-10"
-      >
-        <h1 class="text-4xl leading-snug font-bold">Discover the Authentic Taste of Indonesia</h1>
-        <p class="text-md">
-          Experience the rich flavors of traditional Indonesian dishes, made with love from every
-          corner of the archipelago — a culinary journey that celebrates heritage, spices, and the
-          warmth of our culture.
-        </p>
-
-        <button
-          class="mt-2 px-3 py-2 text-slate-600 bg-slate-200 font-bold rounded-full transition text-sm"
-        >
-          View Menu
-        </button>
-      </div>
-    </div>
-
-    <!-- Category Section -->
-    <div class="max-w-[60%]">
-      <h3 class="font-bold! text-3xl mb-2">Top our favorite menu</h3>
-      <p class="text-slate-400 text-sm mb-6 font-medium">
-        Explore our menu to experience the essence of Indonesian cuisine — a delightful blend of
-        tradition, culture, and flavor. From the smoky aroma of satay to the rich spices of rendang,
-        each dish captures the warmth and authenticity of Indonesia.
-      </p>
-    </div>
-    <div class="flex justify-center gap-14 mb-5">
-      <div class="flex flex-col items-center">
-        <img src="/images/soto-kudus.jpg" alt="Salad" class="w-28 h-28 rounded-full object-cover" />
-        <p class="mt-2 font-medium text-slate-400 text-sm">Soto Kudus</p>
-      </div>
-      <div class="flex flex-col items-center">
-        <img src="/images/mie-gomak.jpg" alt="Salad" class="w-28 h-28 rounded-full object-cover" />
-        <p class="mt-2 font-medium text-slate-400 text-sm">Mie Gomak</p>
-      </div>
-      <div class="flex flex-col items-center">
-        <img src="/images/nasi-uduk.jpg" alt="Salad" class="w-28 h-28 rounded-full object-cover" />
-        <p class="mt-2 font-medium text-slate-400 text-sm">Nasi Uduk</p>
-      </div>
-      <div class="flex flex-col items-center">
-        <img
-          src="/images/nasi-timbel.jpg"
-          alt="Salad"
-          class="w-28 h-28 rounded-full object-cover"
-        />
-        <p class="mt-2 font-medium text-slate-400 text-sm">Nasi Timbel</p>
-      </div>
-      <div class="flex flex-col items-center">
-        <img
-          src="/images/nasi-kuning.jpg"
-          alt="Salad"
-          class="w-28 h-28 rounded-full object-cover"
-        />
-        <p class="mt-2 font-medium text-slate-400 text-sm">Nasi Kuning</p>
-      </div>
-      <div class="flex flex-col items-center">
-        <img src="/images/sate-ayam.jpg" alt="Salad" class="w-28 h-28 rounded-full object-cover" />
-        <p class="mt-2 font-medium text-slate-400 text-sm">Sate Ayam</p>
-      </div>
-      <div class="flex flex-col items-center">
-        <img
-          src="/images/ikan-cakalang.jpg"
-          alt="Salad"
-          class="w-28 h-28 rounded-full object-cover"
-        />
-        <p class="mt-2 font-medium text-slate-400 text-sm">Ikan Cakalang</p>
-      </div>
-    </div>
-
-    <hr class="border-t-2 border-gray-300 mx-auto my-4" />
-
-    <!-- Menu Top -->
-    <h3 class="font-bold text-3xl">Explore best our menu</h3>
-    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-10 py-6 justify-items-center">
-      <!-- Soto Kudus -->
-      <div
-        class="bg-white rounded-2xl shadow-md overflow-hidden w-64 hover:shadow-lg transition-shadow duration-300"
-      >
-        <img src="/images/soto-kudus.jpeg" alt="Soto Kudus" class="w-full h-40 object-cover" />
-
-        <div class="p-4">
-          <h3 class="text-xl font-semibold text-gray-800">Soto Kudus</h3>
-          <p class="text-sm text-orange-500 font-medium mb-2">Kudus, Central Java</p>
-
-          <p class="text-gray-600 text-sm mb-4">
-            A flavorful chicken soup served with rice and rich aromatic broth, representing the warm
-            taste of Central Java's culinary heritage.
+  <div class="heritage-simple">
+    <header class="hero container">
+      <div class="row align-items-center">
+        <div class="col-lg-7">
+          <span class="label">Est. 1945 — Warisan Nusantara</span>
+          <h1 class="title">Cita Rasa <br />Ibu Pertiwi.</h1>
+          <p class="tagline">“Jawa adalah kunci Nusantara”</p>
+          <p class="desc">
+            Menyajikan kemurnian resep tradisional yang dijaga lintas generasi. Sepenuhnya dari
+            hasil bumi pilihan.
           </p>
-
-          <div class="flex justify-between items-center">
-            <span class="text-lg font-bold text-orange-600">Rp 25.000</span>
-            <button
-              class="bg-orange-500 text-white text-sm px-3 py-1 rounded-full hover:bg-orange-600 transition"
-            >
-              Order
-            </button>
+          <div class="btn-layout">
+            <router-link to="/menu" class="btn-primary">Jelajahi Nusantara</router-link>
+          </div>
+        </div>
+        <div class="col-lg-5">
+          <div class="img-frame">
+            <img src="/images/banner.jpg" alt="Sajian Utama" />
           </div>
         </div>
       </div>
+    </header>
 
-      <!-- Mie Gomak -->
-      <div
-        class="bg-white rounded-2xl shadow-md overflow-hidden w-64 hover:shadow-lg transition-shadow duration-300"
-      >
-        <img src="/images/mie-gomak.jpg" alt="Mie Gomak" class="w-full h-40 object-cover" />
+    <section class="tribal container mt-2">
+      <div class="row border-top border-bottom py-3 py-lg-5">
+        <h4 class="text-center section-title mb-4">Menu Favorit Nusantara</h4>
+        <div class="col-md-4 item" v-for="item in tribalCultures" :key="item.tribe">
+          <div class="item-img-wrapper mb-4">
+            <img :src="item.image" :alt="item.signature" class="item-img" />
+          </div>
+          <span class="item-tribe">{{ item.tribe }}</span>
+          <h3 class="item-signature">{{ item.signature }}</h3>
+          <p class="item-desc">{{ item.desc }}</p>
+        </div>
+      </div>
+    </section>
 
-        <div class="p-4">
-          <h3 class="text-xl font-semibold text-gray-800">Mie Gomak</h3>
-          <p class="text-sm text-orange-500 font-medium mb-2">Toba, North Sumatera</p>
-
-          <p class="text-gray-600 text-sm mb-4">
-            Often called Batak-style spaghetti, this thick noodle dish is served with creamy coconut
-            sauce and bold spices that awaken your taste buds.
-          </p>
-
-          <div class="flex justify-between items-center">
-            <span class="text-lg font-bold text-orange-600">Rp 28.000</span>
-            <button
-              class="bg-orange-500 text-white text-sm px-3 py-1 rounded-full hover:bg-orange-600 transition"
-            >
-              Order
-            </button>
+    <section class="about-nusantara container mt-0 mb-0 py-5">
+      <div class="row justify-content-center">
+        <div class="col-lg-8 text-center">
+          <span class="item-tribe text-secondary">{{ nusantaraInfo.subtitle }}</span>
+          <h2 class="section-title">{{ nusantaraInfo.title }}</h2>
+          <div class="divider"></div>
+          <p class="nusantara-text">{{ nusantaraInfo.content }}</p>
+          <div class="nusantara-stats row mt-lg-4">
+            <div class="col-4">
+              <span class="stat-num">17k+</span>
+              <span class="stat-label">Pulau</span>
+            </div>
+            <div class="col-4">
+              <span class="stat-num">1.3k+</span>
+              <span class="stat-label">Suku Bangsa</span>
+            </div>
+            <div class="col-4">
+              <span class="stat-num">700+</span>
+              <span class="stat-label">Bahasa</span>
+            </div>
           </div>
         </div>
       </div>
-
-      <!-- Nasi Timbel -->
-      <div
-        class="bg-white rounded-2xl shadow-md overflow-hidden w-64 hover:shadow-lg transition-shadow duration-300"
-      >
-        <img src="/images/nasi-timbel.jpg" alt="Nasi Timbel" class="w-full h-40 object-cover" />
-
-        <div class="p-4">
-          <h3 class="text-xl font-semibold text-gray-800">Nasi Timbel</h3>
-          <p class="text-sm text-orange-500 font-medium mb-2">Sunda, West Java</p>
-
-          <p class="text-gray-600 text-sm mb-4">
-            Steamed rice wrapped in banana leaf, served with fried chicken, tofu, tempeh, and sambal
-            — a true Sundanese comfort meal full of aroma and flavor.
-          </p>
-
-          <div class="flex justify-between items-center">
-            <span class="text-lg font-bold text-orange-600">Rp 30.000</span>
-            <button
-              class="bg-orange-500 text-white text-sm px-3 py-1 rounded-full hover:bg-orange-600 transition"
-            >
-              Order
-            </button>
-          </div>
-        </div>
-      </div>
-    </div>
+    </section>
   </div>
 </template>
 
-<style></style>
+<style scoped>
+@import url('https://fonts.googleapis.com/css2?family=Crimson+Pro:wght@400;700&family=Inter:wght@400;600&display=swap');
+
+.heritage-simple {
+  background-color: #f9f7f2;
+  color: #2b2621;
+  font-family: 'Inter', sans-serif;
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+/* --- Hero --- */
+.hero {
+  padding: 80px 0;
+}
+.label {
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: #8a7b6a;
+}
+.title {
+  font-family: 'Crimson Pro', serif;
+  font-size: 4.5rem;
+  font-weight: 700;
+  line-height: 1;
+  margin: 10px 0;
+}
+.tagline {
+  font-family: 'Crimson Pro', serif;
+  font-style: italic;
+  font-size: 1.5rem;
+  color: #5a4d41;
+  margin-bottom: 20px;
+}
+.desc {
+  font-size: 1.1rem;
+  line-height: 1.7;
+  color: #5a4d41;
+  max-width: 450px;
+  margin-bottom: 30px;
+}
+.btn-primary {
+  background: #2b2621;
+  color: white;
+  border: none;
+  padding: 15px 30px;
+  font-weight: 600;
+  transition: 0.3s;
+  border-radius: 10px;
+  text-decoration: none;
+}
+.btn-primary:hover {
+  background: #463f38;
+}
+.img-frame img {
+  width: 100%;
+  border-radius: 20px;
+  height: 450px;
+  object-fit: cover;
+  box-shadow: 20px 20px 0px #e7e2d8;
+}
+
+/* --- Tribal Items --- */
+.item {
+  padding: 20px 30px;
+  transition: 0.3s;
+}
+.item-img-wrapper {
+  width: 100%;
+  height: 240px;
+  overflow: hidden;
+  border-radius: 15px;
+  background-color: #e7e2d8; /* Loader sederhana sebelum gambar muncul */
+}
+.item-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.6s ease;
+}
+.item:hover .item-img {
+  transform: scale(1.1);
+}
+.item-tribe {
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: capitalize;
+  color: #8a7b6a;
+  display: block;
+  margin-bottom: 6px;
+}
+.item-signature {
+  font-family: 'Crimson Pro', serif;
+  font-weight: 700;
+  font-size: 1.6rem;
+  margin-bottom: 8px;
+}
+.item-desc {
+  font-size: 0.95rem;
+  color: #5a4d41;
+  line-height: 1.5;
+}
+
+/* --- About Section --- */
+.section-title {
+  font-family: 'Crimson Pro', serif;
+  font-size: 2.2rem;
+  font-weight: 500;
+  margin-top: 5px;
+  font-style: italic;
+}
+.divider {
+  width: 60px;
+  height: 2px;
+  background-color: #d1c7bc;
+  margin: 20px auto;
+}
+.nusantara-text {
+  font-size: 1.25rem;
+  line-height: 1.8;
+  color: #5a4d41;
+  font-family: 'Crimson Pro', serif;
+  font-style: italic;
+}
+.stat-num {
+  display: block;
+  font-family: 'Crimson Pro', serif;
+  font-size: 2.2rem;
+  font-weight: 700;
+  color: #2b2621;
+}
+.stat-label {
+  font-size: 0.7rem;
+  text-transform: uppercase;
+  font-weight: 700;
+  color: #8a7b6a;
+  letter-spacing: 1px;
+}
+
+@media (max-width: 991px) {
+  .hero {
+    padding: 30px 0px;
+  }
+  .title {
+    font-size: 3rem;
+    text-align: center;
+  }
+  .tagline,
+  .label {
+    display: block;
+    text-align: center;
+  }
+
+  .btn-layout {
+    text-align: center;
+  }
+
+  .desc {
+    max-width: fit-content;
+    text-align: center;
+    font-size: 0.9rem;
+  }
+  .item {
+    border-bottom: 1px solid #d1c7bc;
+    margin-bottom: 20px;
+  }
+  .img-frame img {
+    display: none;
+  }
+}
+</style>

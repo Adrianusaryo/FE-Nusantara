@@ -5,7 +5,7 @@ interface IRegister {
 }
 
 interface ILogin {
-  email: string
+  identifier: string
   password: string
 }
 
